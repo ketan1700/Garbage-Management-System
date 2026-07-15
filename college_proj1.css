@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f9f9;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    /* overflow: hidden; */
+  }
+
+                   /* background */
+                  
+                  .background {
+                    background: url('https://img.freepik.com/premium-photo/green-natural-background-greenery-background_125452-314.jpg') center/cover no-repeat;
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    z-index: -2;
+                    opacity: 0.8;
+                  }
+               
+                 /* .background::after {
+                    content: '';
+                    position: absolute;
+                    top: 0; left: 0;
+                    width: 100%; height: 100%;
+                    background-color: rgba(255, 255, 255, 0.4); white with 40% opacity 
+                    z-index: -1; */
+  
+  .navbar {
+    background-color: #333;
+    padding: 15px 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(94, 246, 0);
+    opacity: 0.7;
+  }
+    
+  
+    
+
+
+  .logo {
+    font-size: 2.2rem;
+    font-weight: bold;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    padding: 0px 35px;
+    font-size: 2.2rem;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #ff9800;
+    background-color: #178e1f;
+    border-radius: 30px;
+  }
+
+.container{
+    border: 2pz solid black;
+}
+   
+  header {
+    background: linear-gradient(to right, #16a085, #1abc9c);
+    font-weight: bold;
+    color: white;
+    opacity: 0.7;
+    padding: 5px;
+    text-align: center;
+    border-bottom: 2px solid rgb(94, 246, 0);
+  }
+  main {
+    padding: 0.8rem;
+    max-width: 800px;
+    margin: auto;
+  }
+  form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+  }
+  input, select, textarea, button {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+  button:hover {
+    background-color: #219150;
+  }
+  .hidden {
+    display: none;
+  }
+  .center {
+    text-align: center;
+  }
+  img.icon {
+    max-width: 80px;
+    margin-bottom: 10px;
+  }
+  .note {
+    font-style: italic;
+    color: #2d3436;
+    background-color: #dfe6e9;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+  }
+  .scoreboard {
+    background-color: #fef9e7;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    margin-top: 1.5rem;
+  }
+  .scoreboard h4 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+  .scoreboard ul {
+    list-style: none;
+    padding: 0;
+  }
+  .scoreboard li {
+    padding: 0.5rem;
+    border-bottom: 1px solid #ddd;
+  }
+  .popup-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    display: none;
+    z-index: 9999;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+    animation: slideIn 0.5s ease;
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translate(-50%, -50%); }
+    to { opacity: 1; transform: translate(-50%, -50%); }
+  }

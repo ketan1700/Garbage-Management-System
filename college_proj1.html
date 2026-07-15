@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garbage Reporter</title>
+    <link rel="stylesheet" href="college_proj1.css">
+    <style>
+        /* body{
+        background-image: url("https://img.freepik.com/premium-photo/green-natural-background-greenery-background_125452-314.jpg");
+        background-position: center;
+        background-size: cover;
+        z-index: ;
+    } */
+
+
+        #mainContent {}
+
+        #loginSection {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <body>
+        <div class="background"></div>
+        <div class="content">
+            <!-- Your form or website content here -->
+        </div>
+    </body>
+
+    <header class="navbar">
+        <div class="logo">Garbage Reporter</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+
+
+    <header>
+        <!-- <h1>Garbage Reporter</h1> -->
+        <p>Click a photo, upload and help to clean your city and earn credit!</p>
+    </header>
+
+
+    <main>
+        <!-- Login Page -->
+        <section id="loginSection">
+            <div class="center">
+                <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" alt="Login Icon" class="icon">
+                <h2>Login / Register</h2>
+            </div>
+            <form id="loginForm">
+                <input type="text" id="fullName" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Enter the Green World</button>
+            </form>
+        </section>
+
+        <!-- Main Website Content -->
+        <div id="mainContent" class="hidden">
+            <!-- Welcome Thought -->
+            <section class="center">
+                <img src="https://cdn-icons-png.flaticon.com/512/1584/1584894.png" alt="Environment" class="icon">
+                <h2>Welcome, Eco-Warrior!</h2>
+                <p>"Small steps by many people can create a cleaner, greener world." 🌍</p>
+            </section>
+
+            <!-- Upload Waste Report -->
+            <section>
+                <h3>   Report Garbage</h3>
+                <form id="reportForm">
+                    <input type="text" id="reporterName" placeholder="Your Name" readonly>
+                    <input type="email" id="reporterEmail" placeholder="Your Email" readonly>
+
+                    <select id="stateSelect" required>
+                        <option value="">Select State</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                    </select>
+
+                    <select id="districtSelect" required>
+                        <option value="">Select District</option>
+                    </select>
+
+                    <select id="citySelect" required>
+                        <option value="">Select City</option>
+                    </select>
+
+                    <input type="text" placeholder="Landmark" required>
+
+                    <select required>
+                        <option value="">Type of Waste</option>
+                        <option value="Plastic">Plastic</option>
+                        <option value="Organic">Organic</option>
+                        <option value="Electronic">Electronic</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <textarea placeholder="Additional Notes (optional)"></textarea>
+                    <input type="file" accept="image/*" required>
+                    <button type="submit">Submit Report</button>
+                </form>
+            </section>
+
+            <!-- Credit Score Display -->
+            <section>
+                <h3>🏆 Your Credit Score</h3>
+                <p><strong>Current Score:</strong> <span id="score">0</span> points</p>
+                <p>Earn more points by uploading reports. Be the top cleaner in your area!</p>
+                <div class="note">🌟 When your score reaches <strong>150 points</strong>, you will receive an
+                    <strong>award and certificate</strong> from our team! Keep going!</div>
+
+                <div class="scoreboard">
+                    <h4>🔥 Top Scorers in Your Area</h4>
+                    <ul>
+                        <li>1. Priya Sharma - 160 pts - Pune</li>
+                        <li>2. Rahul Verma - 140 pts - Pune</li>
+                        <li>3. Aditi Deshmukh - 120 pts - Pune</li>
+                        <li>4. You! - <span id="score">0</span> pts</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Feedback Section -->
+            <section>
+                <h3>💬 Share Your Feedback</h3>
+                <form id="feedbackForm">
+                    <textarea placeholder="Tell us what you think..." required></textarea>
+                    <button type="submit">Submit Feedback</button>
+                </form>
+            </section>
+        </div>
+    </main>
+  
+
+    <!-- Popup Message -->
+    <div class="popup-message" id="popupMessage">
+        ✅Thank you for contributing to clean our city! Our team will clean the mentioned place within 30 minutes.<br>
+        🧾Customer ID:<span id="customerNumber"></span>
+    </div>
+
+    <script src="college_proj1.js">
+        // const loginForm = document.getElementById('loginForm');
+        // const loginSection = document.getElementById('loginSection');
+        // const mainContent = document.getElementById('mainContent');
+        // const scoreDisplay = document.querySelectorAll('#score');
+        // const reporterName = document.getElementById('reporterName');
+        // const reporterEmail = document.getElementById('reporterEmail');
+        // const fullName = document.getElementById('fullName');
+        // const email = document.getElementById('email');
+        // const popupMessage = document.getElementById('popupMessage');
+        // const customerNumber = document.getElementById('customerNumber');
+
+        // let creditScore = 0;
+
+        // loginForm.addEventListener('submit', function (event) {
+        //     event.preventDefault();
+        //     loginSection.classList.add('hidden');
+        //     mainContent.classList.remove('hidden');
+        //     reporterName.value = fullName.value;
+        //     reporterEmail.value = email.value;
+        // });
+
+        // document.getElementById('reportForm').addEventListener('submit', function (event) {
+        //     event.preventDefault();
+        //     creditScore += 10;
+        //     scoreDisplay.forEach(score => score.textContent = creditScore);
+        //     const randomNo = Math.floor(100000 + Math.random() * 900000);
+        //     customerNumber.textContent = randomNo;
+        //     popupMessage.style.display = 'block';
+        //     setTimeout(() => { popupMessage.style.display = 'none'; }, 8000);
+        //     this.reset();
+        //     reporterName.value = fullName.value;
+        //     reporterEmail.value = email.value;
+        // });
+
+        // document.getElementById('feedbackForm').addEventListener('submit', function (event) {
+        //     event.preventDefault();
+        //     alert("Thank you for your feedback!");
+        //     this.reset();
+        // });
+
+        // const stateDistrictMap = {
+        //     Maharashtra: ["Pune", "Mumbai", "Nagpur"],
+        //     Gujarat: ["Ahmedabad", "Surat", "Vadodara"],
+        //     Karnataka: ["Bangalore", "Mysore", "Hubli"],
+        //     Rajasthan: ["Jaipur", "Udaipur", "Jodhpur"]
+        // };
+
+        // const districtCityMap = {
+        //     Pune: ["Shivajinagar", "Hinjewadi", "Kothrud"],
+        //     Mumbai: ["Andheri", "Dadar", "Borivali"],
+        //     Nagpur: ["Sitabuldi", "Dharampeth"],
+        //     Ahmedabad: ["Maninagar", "Navrangpura"],
+        //     Surat: ["Adajan", "Vesu"],
+        //     Vadodara: ["Alkapuri", "Gotri"],
+        //     Bangalore: ["MG Road", "Indiranagar", "Whitefield"],
+        //     Mysore: ["VV Mohalla", "Jayalakshmipuram"],
+        //     Hubli: ["Vidyanagar", "Keshwapur"],
+        //     Jaipur: ["Malviya Nagar", "Vaishali Nagar"],
+        //     Udaipur: ["Hiran Magri", "Fatehpura"],
+        //     Jodhpur: ["Sardarpura", "Ratanada"]
+        // };
+
+        // const stateSelect = document.getElementById("stateSelect");
+        // const districtSelect = document.getElementById("districtSelect");
+        // const citySelect = document.getElementById("citySelect");
+
+        // stateSelect.addEventListener("change", function () {
+        //     districtSelect.innerHTML = '<option value="">Select District</option>';
+        //     citySelect.innerHTML = '<option value="">Select City</option>';
+        //     const districts = stateDistrictMap[this.value] || [];
+        //     districts.forEach(d => {
+        //         const option = document.createElement("option");
+        //         option.value = d;
+        //         option.textContent = d;
+        //         districtSelect.appendChild(option);
+        //     });
+        // });
+
+        // districtSelect.addEventListener("change", function () {
+        //     citySelect.innerHTML = '<option value="">Select City</option>';
+        //     const cities = districtCityMap[this.value] || [];
+        //     cities.forEach(c => {
+        //         const option = document.createElement("option");
+        //         option.value = c;
+        //         option.textContent = c;
+        //         citySelect.appendChild(option);
+        //     });
+        // });
+    </script>
+</body>
+
+</html>
